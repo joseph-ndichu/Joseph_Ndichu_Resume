@@ -17,7 +17,7 @@ Software developer focused on application security. Built EstenLab, a cybersecur
 
 **Networking labs and coursework:** Wireshark, Nmap, Zenmap, Cisco Packet Tracer, GNS3, Kali Linux, Ubuntu, TCP/IP, IPv4/IPv6, network troubleshooting.
 
-**Currently studying:** CCNA and CCST material; practicing with TryHackMe and SEED Labs.
+**Currently studying:** CCNA and CCST; practicing with TryHackMe and SEED Labs.
 
 ## Experience
 
